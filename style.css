@@ -1,0 +1,10 @@
+body { background:#222; color:#fff; text-align:center; font-family:sans-serif; }
+#board {
+  width:300px; height:300px; margin:20px auto;
+  display:grid; grid-template-columns:repeat(10,1fr);
+  grid-template-rows:repeat(10,1fr);
+  gap:2px;
+}
+.cell { width:100%; aspect-ratio:1; background:#444; }
+.cell.filled { background:#00f; }
+button { padding:10px 20px; margin-top:10px; }
